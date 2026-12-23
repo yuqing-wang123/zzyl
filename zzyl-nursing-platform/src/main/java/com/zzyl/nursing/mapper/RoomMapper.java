@@ -3,6 +3,7 @@ package com.zzyl.nursing.mapper;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.zzyl.nursing.domain.Room;
 import com.zzyl.nursing.vo.RoomVo;
+import io.lettuce.core.dynamic.annotation.Param;
 import org.apache.ibatis.annotations.Mapper;
 
 import java.util.List;
@@ -67,4 +68,12 @@ public interface RoomMapper extends BaseMapper<Room>
     List<RoomVo> selectByFloorId(Long floorId);
 
     List<RoomVo> selectByFloorIdWithNur(Long floorId);
+
+    /**
+     * 根据房间 id 获取房间数据
+     *
+     * @param id
+     * @return
+     */
+    RoomVo getRoomById(@Param("id") Long id);
 }

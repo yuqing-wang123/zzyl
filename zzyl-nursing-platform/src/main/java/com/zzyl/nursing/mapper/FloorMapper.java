@@ -2,6 +2,8 @@ package com.zzyl.nursing.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 import com.zzyl.nursing.domain.Floor;
+import com.zzyl.nursing.vo.TreeVo;
+import io.lettuce.core.dynamic.annotation.Param;
 import org.apache.ibatis.annotations.Mapper;
 
 import java.util.List;
@@ -68,4 +70,12 @@ public interface FloorMapper extends BaseMapper<Floor>
      * @return 结果
      */
     List<Floor> selectAllByNur();
+
+
+    /**
+     * 根据床状态查询房间和床
+     * @param status 床状态
+     * @return 房间和床
+     */
+    List<TreeVo> getRoomAndBedByBedStatus(@Param("status") Integer status);
 }
