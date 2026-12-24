@@ -59,4 +59,12 @@ public interface IContractService extends IService<Contract>
      * @return 结果
      */
     public int deleteContractById(Long id);
+
+    /**
+     * 更新合同状态
+     *
+     * @param 合同主键
+     * @return 结果
+     */
+    void updateContractStatus();
 }
