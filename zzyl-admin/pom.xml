@@ -16,6 +16,11 @@
     </description>
 
     <dependencies>
+<!--        单元测试起步依赖-->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+        </dependency>
 
         <!-- spring-boot-devtools -->
         <dependency>
